@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>This Is For You ❤️</title>
+<style>
+body {
+ margin:0; height:100vh; overflow:hidden;
+ background:linear-gradient(135deg,#180b29,#542044,#130d29);
+ color:white; font-family:Arial; text-align:center;
+ display:flex; align-items:center; justify-content:center;
+}
+.card {padding:25px}
+.scene {font-size:85px; animation:float 2s infinite alternate}
+h1 {color:#ff9bc8; font-size:32px}
+p {font-size:23px; line-height:1.6}
+.heart {position:fixed; animation:rise 5s linear infinite; bottom:-40px}
+@keyframes float {to{transform:translateY(-12px)}}
+@keyframes rise {to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+</style>
+</head>
+<body>
+<div class="card">
+<div class="scene">💻 👩🏻‍❤️‍👨🏻</div>
+<h1>Hey You! ❤️</h1>
+<div style="font-size:45px">🤗💕</div>
+<p>
+I miss you soooo mucccch!<br>
+I need you soooo muccch!
+</p>
+<div style="font-size:35px">❤️ 🥰 ❤️</div>
+</div>
+<script>
+function heart(){
+ let h=document.createElement("div");
+ h.className="heart";
+ h.innerHTML="💗";
+ h.style.left=Math.random()*100+"%";
+ h.style.fontSize=(20+Math.random()*30)+"px";
+ document.body.appendChild(h);
+ setTimeout(()=>h.remove(),5000);
+}
+setInterval(heart,400);
+</script>
+</body>
+</html>
